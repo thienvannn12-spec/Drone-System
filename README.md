@@ -1,4 +1,4 @@
-﻿# Drone System
+# Drone System
 
 Hệ thống điều khiển drone nhúng trên nền tảng STM32, gồm firmware cho bộ phát, bộ thu và bộ điều khiển bay.
 
@@ -11,7 +11,11 @@ Hệ thống điều khiển drone nhúng trên nền tảng STM32, gồm firmwa
 
 <p align="center"><em>Prototype phần cứng của dự án.</em></p>
 
-<p align="center"><a href="media/d3.mp4">▶ Xem video demo (MP4)</a></p>
+## Video
+
+- [Xem video demo hệ thống (MP4)](media/d3.mp4)
+- [Xem video bay thử 1 (MP4)](media/d4.mp4)
+- [Xem video bay thử 2 (MP4)](media/d5.mp4)
 
 ## Các thành phần
 
