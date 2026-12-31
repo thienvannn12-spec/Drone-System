@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 342" width="1000" height="342" role="img" aria-labelledby="title desc">
+  <title id="title">Đường truyền lệnh và dữ liệu cảm biến của FC1.1</title>
+  <desc id="desc">TX gửi lệnh qua LoRa 433 MHz tới FC1.1. Bộ điều khiển bay đọc MPU6500, BMP580 và GPS, rồi phát DShot600 tới bốn ESC.</desc>
+  <rect width="1000" height="342" rx="16" fill="#0c192a"/>
+  <g fill="#12263c" stroke="#35516b" stroke-width="1.5">
+    <rect x="24" y="24" width="212" height="148" rx="12"/>
+    <rect x="370" y="24" width="260" height="148" rx="12" fill="#0c343e" stroke="#43d7bd" stroke-width="2"/>
+    <rect x="764" y="24" width="212" height="148" rx="12"/>
+    <rect x="24" y="235" width="300" height="83" rx="10"/>
+    <rect x="350" y="235" width="300" height="83" rx="10"/>
+    <rect x="676" y="235" width="300" height="83" rx="10"/>
+  </g>
+  <g stroke="#5ae3c6" stroke-width="3" fill="none">
+    <path d="M236 98H355 M630 98H749"/>
+    <path d="M354 92l11 6-11 6z M748 92l11 6-11 6z" fill="#5ae3c6"/>
+  </g>
+  <g fill="none" stroke="#81b9f6" stroke-width="2.5">
+    <path d="M174 235v-20q0-10 10-10h237q10 0 10-10v-10 M500 235v-50 M826 235v-20q0-10-10-10H579q-10 0-10-10v-10"/>
+    <path d="M425 186l6-10 6 10z M494 186l6-10 6 10z M563 186l6-10 6 10z" fill="#81b9f6"/>
+  </g>
+  <g fill="none" stroke="#5ae3c6" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="44" y="48" width="36" height="24" rx="6"/>
+    <path d="M52 48l-3-10 M51 60h8 M55 56v8 M68 59h1 M74 63h1"/>
+    <rect x="393" y="44" width="30" height="30" rx="4"/>
+    <path d="M400 38v6m8-6v6m8-6v6m-16 30v6m8-6v6m8-6v6m-29-29h6m-6 8h6m-6 8h6m30-16h6m-6 8h6m-6 8h6"/>
+    <rect x="401" y="52" width="14" height="14" rx="2"/>
+    <path d="M793 49l24 24m-24 0 24-24"/>
+    <circle cx="793" cy="49" r="7"/><circle cx="817" cy="49" r="7"/>
+    <circle cx="793" cy="73" r="7"/><circle cx="817" cy="73" r="7"/>
+  </g>
+  <g font-family="Arial, sans-serif" fill="#f2f7ff">
+    <g font-size="26" font-weight="bold">
+      <text x="94" y="69">TX</text><text x="444" y="69">FC1.1</text><text x="838" y="69">4 ESC</text>
+    </g>
+    <g font-size="20">
+      <text x="44" y="110">STM32F103C8</text><text x="392" y="110">STM32F405RG</text><text x="785" y="110">4 động cơ</text>
+    </g>
+    <g font-size="18" fill="#bcd0e5">
+      <text x="44" y="142">ADC1 + DMA</text><text x="392" y="142">FreeRTOS · PID</text><text x="785" y="142">M1–M4</text>
+    </g>
+    <g font-size="18">
+      <g fill="#5ae3c6" font-weight="bold">
+        <text x="280" y="80">LoRa</text><text x="654" y="80">DShot600</text>
+      </g>
+      <g fill="#bcd0e5">
+        <text x="266" y="129">433 MHz</text><text x="645" y="129">TIM1 + DMA</text>
+      </g>
+    </g>
+    <g font-size="21" font-weight="bold">
+      <text x="44" y="267">MPU6500</text><text x="370" y="267">BMP580</text><text x="696" y="267">GPS</text>
+    </g>
+    <g fill="#99caff" font-size="18">
+      <text x="202" y="267">SPI3 · DMA</text><text x="591" y="267">I²C1</text><text x="819" y="267">USART6 · DMA</text>
+    </g>
+    <g font-size="18" fill="#c0d3e8">
+      <text x="44" y="297">Gia tốc và tốc độ góc</text><text x="370" y="297">Áp suất khí quyển</text><text x="696" y="297">Bản tin NMEA</text>
+    </g>
+  </g>
+</svg>
